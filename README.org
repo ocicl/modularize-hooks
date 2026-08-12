@@ -6,4 +6,4 @@ Generic hooks and triggers extension for modularize.
 | source  | git:https://codeberg.org/shinmera/modularize-hooks.git |
 | commit  | 2656a7d                                              |
 | systems | modularize-hooks                                     |
-|---------+------------------------------------------------------|
+|---------+------------------------------------------------------| 
